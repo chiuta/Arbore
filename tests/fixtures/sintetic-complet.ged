@@ -1,0 +1,134 @@
+0 HEAD
+1 SOUR SINTETIC
+2 NAME Fixture sintetic Arbore (date inventate)
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG Romanian
+1 SUBM @U1@
+0 @U1@ SUBM
+1 NAME Autor Sintetic
+0 @I1@ INDI
+1 NAME Ioana Ștefania /Țurcanu/
+2 GIVN Ioana Ștefania
+2 SURN Țurcanu
+2 NICK Ștefi
+1 NAME Ioana /Văcărescu/
+2 TYPE birth
+1 SEX F
+1 BIRT
+2 DATE 3 MAR 1951
+2 PLAC Târgu Frumos, Iași, România
+2 NOTE Născută în ziua de mărțișor; ăâîșț ĂÂÎȘȚ ţşŢŞ.
+2 SOUR @S1@
+3 PAGE Registrul nr. 4, f. 17
+3 QUAY 3
+1 OCCU învățătoare
+2 DATE FROM 1972 TO 2011
+2 PLAC Hârlău
+1 RESI
+2 ADDR Str. Ștefan cel Mare nr. 5
+3 CITY Iași
+3 CTRY România
+2 DATE ABT 1990
+1 EVEN Premiul Școlii
+2 TYPE Distincție
+2 DATE 15 JUN 2001
+1 DEAT
+2 DATE BEF 2020
+2 CAUS (cauză necunoscută)
+1 BURI
+2 PLAC Cimitirul Eternitatea, Iași
+1 NOTE O notă lungă pe mai multe rânduri.
+2 CONT Al doilea rând cu „ghilimele românești” și – liniuță.
+2 CONT Al treilea rând, cu simboluri @@ dublate.
+1 SOUR @S1@
+2 PAGE p. 2
+1 SOUR Mărturie orală a fiicei (text liber)
+1 FAMS @F1@
+1 FAMC @F0@
+2 PEDI birth
+1 _TAG arhivă
+1 _LIVING N
+0 @I2@ INDI
+1 NAME Vasile /Țurcanu/
+2 GIVN Vasile
+2 SURN Țurcanu
+1 SEX M
+1 BIRT
+2 DATE BET 1945 AND 1948
+2 PLAC Pașcani
+1 DEAT
+2 DATE 12 DEC 2009
+1 FAMS @F1@
+1 FAMS @F2@
+1 ASSO @I4@
+2 RELA nașul de cununie
+0 @I3@ INDI
+1 NAME Mihaela /Țurcanu/
+2 GIVN Mihaela
+2 SURN Țurcanu
+1 SEX F
+1 BIRT
+2 DATE 1 JAN 1975
+1 FAMC @F1@
+2 PEDI birth
+1 FAMS @F3@
+0 @I4@ INDI
+1 NAME Gheorghe /Moldovan/
+1 SEX M
+1 BIRT
+2 DATE AFT 1940
+1 DEAT
+2 DATE 1999
+1 FAMS @F0@
+0 @I5@ INDI
+1 NAME Dan Ionuț /Țurcanu/
+1 SEX M
+1 BIRT
+2 DATE 20 FEB 1980
+1 FAMC @F1@
+2 PEDI adopted
+1 _UID 0123-ABCD
+0 @I6@ INDI
+1 NAME Elena /Pop/
+1 SEX F
+1 FAMS @F2@
+0 @F0@ FAM
+1 HUSB @I4@
+1 CHIL @I1@
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I1@
+1 CHIL @I3@
+1 CHIL @I5@
+1 MARR
+2 DATE 7 JUL 1972
+2 PLAC Iași
+2 NOTE Nuntă mică, ceremonie civilă.
+2 SOUR @S1@
+1 DIV
+2 DATE 1985
+1 NOTE Familia a locuit la Iași.
+1 _CUSTFAM valoare
+0 @F2@ FAM
+1 HUSB @I2@
+1 WIFE @I6@
+1 MARR Y
+0 @F3@ FAM
+1 WIFE @I3@
+1 _MSTAT partners
+0 @S1@ SOUR
+1 TITL Registrul stării civile, Târgu Frumos
+1 ABBR Reg. stare civilă
+1 AUTH Primăria Târgu Frumos
+1 PUBL Arhiva locală, 1951
+1 TEXT Extras din registru (text inventat).
+2 CONT Rândul doi al extrasului.
+1 REPO @R1@
+2 CALN SC-1951
+0 @R1@ REPO
+1 NAME Arhiva Sintetică Iași
+1 ADDR Str. Inventată 1
+0 TRLR

@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.2.3 · **Ultima actualizare:** 2026-11-22
+**Versiune:** 2.3.0 · **Ultima actualizare:** 2026-11-29
 
 **Stare:** stabil · **Offline:** complet
 
@@ -38,7 +38,7 @@ Arbore este un program de genealogie care rulează integral în browser: persoan
 
 - Nu sincronizează între dispozitive și nu are copie în cloud: fă periodic export.
 - Datele stau în browser (localStorage, cu rezervă IndexedDB); ștergerea datelor site-ului sau modul privat le pot elimina.
-- GEDCOM 5.5.1 UTF-8 pentru uz curent; ANSEL/ANSI doar minimal, cu avertisment. GEDCOM 7 și ZIP/GEDZIP nu sunt acceptate. Etichetele necunoscute se păstrează la round-trip, dar nu sunt editabile.
+- GEDCOM 5.5.1 UTF-8 pentru uz curent; ANSEL/ANSI doar minimal, cu avertisment. GEDCOM 7.0 se importă și se exportă (fără ZIP/GEDZIP și fără SCHMA), testat doar pe fișiere scrise de noi. Etichetele necunoscute se păstrează la round-trip, dar nu sunt editabile.
 - Calendarele non-gregoriene se păstrează ca text și sunt tratate aproximativ în verificări.
 - Termenii de rudenie sunt doar în română (interfața e tradusă, terminologia nu); cazurile foarte complexe (căsătorii repetate între rude) primesc o descriere aproximativă sau calea cea mai scurtă. Nu este consultanță juridică sau religioasă.
 - Duplicatele sunt sugestii; verifică înainte de îmbinare.

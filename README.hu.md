@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
-**Verzió:** 2.2.3 · **Utolsó frissítés:** 2026-11-22
+**Verzió:** 2.3.0 · **Utolsó frissítés:** 2026-11-29
 
 **Állapot:** stabil · **Offline:** teljes
 
@@ -36,7 +36,7 @@ Az Arbore egy teljes egészében a böngészőben futó családfakutató program
 
 - Nem szinkronizál az eszközök között, és nincs felhőmásolata: exportálj rendszeresen.
 - Az adatok a böngészőben vannak (localStorage, IndexedDB tartalékkal); a webhelyadatok törlése vagy a privát mód eltávolíthatja őket.
-- GEDCOM 5.5.1 UTF-8 a mindennapi használathoz; az ANSEL/ANSI csak minimálisan, figyelmeztetéssel. A GEDCOM 7 és a ZIP/GEDZIP nem támogatott. Az ismeretlen címkék oda-vissza átalakításkor megmaradnak, de nem szerkeszthetők.
+- GEDCOM 5.5.1 UTF-8 a mindennapi használathoz; az ANSEL/ANSI csak minimálisan, figyelmeztetéssel. A GEDCOM 7.0 importálható és exportálható (ZIP/GEDZIP és SCHMA nélkül), csak általunk írt fájlokon tesztelve. Az ismeretlen címkék oda-vissza átalakításkor megmaradnak, de nem szerkeszthetők.
 - A nem gergely-naptárak szövegként maradnak meg, és az ellenőrzésekben közelítőleg kezelődnek.
 - A rokonsági kifejezések csak románul érhetők el (a felület le van fordítva, a terminológia nem); a nagyon összetett esetekre (rokonok közötti ismételt házasságok) hozzávetőleges leírás vagy a legrövidebb útvonal jelenik meg. Ez nem jogi vagy vallási tanácsadás.
 - A duplikátumok csupán javaslatok; összevonás előtt ellenőrizd őket.

@@ -2,6 +2,13 @@
 
 Format: SemVer MAJOR.MINOR.PATCH. Date: AAAA-LL-ZZ.
 
+## 2.3.0 — 2026-11-29
+
+- Nou: import și export GEDCOM 7.0 (buton „GEDCOM 7.0” în Date și export): fără CHAR/CONC, PEDI cu majuscule, ASSO cu ROLE+PHRASE; la import se acceptă SNOTE (note partajate), pointeri @VOID@, ROLE, și regula v7 pentru «@@» doar la început de linie. Fără ZIP/GEDZIP și fără SCHMA.
+- Nou: poster SVG imprimabil (Diagrame › Poster SVG): hârtie A4–A0 cu dimensiuni fizice în mm, orientare după forma diagramei, titlu, subsol, text alternativ (`title`/`desc`) cu lista persoanelor; fără script și fără resurse externe.
+- Remediere: notele partajate (NOTE @N@) din structuri păstrate ca atare (surse, nume, etc.) nu mai lasă pointeri către o înregistrare eliminată; devin inline.
+- Teste: `tests/gedcom-roundtrip.test.mjs` (fixture sintetic `tests/fixtures/sintetic-complet.ged`: caractere românești, familii, evenimente, note, surse, depozit; round-trip fără pierderi 5.5.1 și 7.0; poster A4–A0).
+
 ## 2.2.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
