@@ -71,7 +71,7 @@ Die Oberfläche ist in ro, en, fr, it, es, pt, hu, de verfügbar. Die Übersetzu
 
 ## Lizenz
 
-MIT — siehe die Datei `LICENSE` im Stammverzeichnis des Repositorys.
+Apache-2.0 — siehe die Datei `LICENSE` im Stammverzeichnis des Repositorys.
 
 ## Verlauf
 

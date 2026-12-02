@@ -71,7 +71,7 @@ A felület ro, en, fr, it, es, pt, hu, de nyelven érhető el. Az fr/it/es/pt/hu
 
 ## Licenc
 
-MIT — lásd a `LICENSE` fájlt a tároló gyökerében.
+Apache-2.0 — lásd a `LICENSE` fájlt a tároló gyökerében.
 
 ## Előzmények
 

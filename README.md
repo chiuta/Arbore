@@ -71,7 +71,7 @@ The interface is available in ro, en, fr, it, es, pt, hu, de. The fr/it/es/pt/hu
 
 ## License
 
-MIT — see the `LICENSE` file at the root of the repository.
+Apache-2.0 — see the `LICENSE` file at the root of the repository.
 
 ## History
 

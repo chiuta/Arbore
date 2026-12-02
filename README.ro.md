@@ -73,7 +73,7 @@ Interfața este în ro, en, fr, it, es, pt, hu, de. Traducerile fr/it/es/pt/hu/d
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE` din rădăcina depozitului.
+Apache-2.0 — vezi fișierul `LICENSE` din rădăcina depozitului.
 
 ## Istoric
 

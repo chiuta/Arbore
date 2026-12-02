@@ -71,7 +71,7 @@ L'interface est disponible en ro, en, fr, it, es, pt, hu, de. Les traductions fr
 
 ## Licence
 
-MIT — voir le fichier `LICENSE` à la racine du dépôt.
+Apache-2.0 — voir le fichier `LICENSE` à la racine du dépôt.
 
 ## Historique
 

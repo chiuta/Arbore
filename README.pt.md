@@ -71,7 +71,7 @@ A interface está disponível em ro, en, fr, it, es, pt, hu, de. As traduções 
 
 ## Licença
 
-MIT — veja o ficheiro `LICENSE` na raiz do repositório.
+Apache-2.0 — veja o ficheiro `LICENSE` na raiz do repositório.
 
 ## Histórico
 
