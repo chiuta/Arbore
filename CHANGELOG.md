@@ -2,6 +2,10 @@
 
 Format: SemVer MAJOR.MINOR.PATCH. Date: AAAA-LL-ZZ.
 
+## Nepublicat
+
+- Import GEDCOM / copie de rezervă: fișierele de peste 150 MB sunt refuzate cu mesajul existent „import eșuat”, iar o eroare de citire a fișierului `.json` este tratată (înainte producea o excepție necontrolată). Test nou `tests/import-limits.test.mjs`.
+
 ## 2.2.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.

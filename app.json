@@ -16,8 +16,8 @@
   "storageKeys": [
     "nodup"
   ],
-  "sizeBytes": 950845,
-  "sha256": "32d5377d2a5573edc4bca64ed608961d30fee4fc51a9b281d9046c78e2857351",
+  "sizeBytes": 951139,
+  "sha256": "9a82785789828fad3bc998bd9bf6207ef40e7bdc3a0b2e02c61fc032cec11f61",
   "csp": {
     "present": true,
     "directives": {
@@ -72,7 +72,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "exit",
