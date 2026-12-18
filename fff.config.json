@@ -1,8 +1,19 @@
 {
-  "exceptions": [
-    {
-      "rule": "unprefixed-storage",
-      "reason": "Cheia „nodup” (perechi de duplicate respinse) este citită prin lsGet/lsSet, care adaugă prefixul fff.arbore.; verificarea statică vede doar litera cheii. Cheia există din versiunea 1.0.0 și nu se redenumește, ca să nu se piardă alegerile utilizatorilor."
-    }
-  ]
+ "exceptions": [
+  {
+   "rule": "unprefixed-storage",
+   "reason": "Cheia „nodup” (perechi de duplicate respinse) este citită prin lsGet/lsSet, care adaugă prefixul fff.arbore.; verificarea statică vede doar litera cheii. Cheia există din versiunea 1.0.0 și nu se redenumește, ca să nu se piardă alegerile utilizatorilor."
+  }
+ ],
+ "quality": {
+  "scores": {
+   "perf": 62,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 92
+  },
+  "date": "2026-12-18",
+  "tool": "Lighthouse 12.8.2",
+  "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+ }
 }
