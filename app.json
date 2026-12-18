@@ -16,8 +16,8 @@
   "storageKeys": [
     "nodup"
   ],
-  "sizeBytes": 982037,
-  "sha256": "7ca10802a33d794d04df8fc7b1f675dd5712dfe70ab22dcdcd4b42bdaa7815f6",
+  "sizeBytes": 983372,
+  "sha256": "e609ea8d360902462b2f541018002a82eae499c9db7b9c6aefda6eb9d3539bc4",
   "csp": {
     "present": true,
     "directives": {
