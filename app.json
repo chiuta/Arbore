@@ -16,13 +16,13 @@
   "storageKeys": [
     "nodup"
   ],
-  "sizeBytes": 983372,
-  "sha256": "e609ea8d360902462b2f541018002a82eae499c9db7b9c6aefda6eb9d3539bc4",
+  "sizeBytes": 985810,
+  "sha256": "b46dec5b8926238c7b51bb67da4d8e8e8f036e82932982f394e42b2fdede40c0",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×6",
+      "script-src": "sha256×7",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "media-src": "data: blob:",
