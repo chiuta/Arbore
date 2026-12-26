@@ -73,7 +73,7 @@ console.log('1. Pornire, meta, CSP, rețea');
     ok('un singur link manifest, către manifest.webmanifest valid (start_url ./, standalone)', info.manifest === 'manifest.webmanifest' && (html.match(/rel="manifest"/g) || []).length === 1 && mf && mf.start_url === './' && mf.display === 'standalone', [info.manifest, mf && mf.start_url]);
     const csp = /http-equiv="Content-Security-Policy"\s+content="([^"]*)"/.exec(html)[1];
     const ss = (/script-src([^;]*)/.exec(csp) || [])[1] || '';
-    const scr = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)].filter(m => !/\bsrc=/.test(m[1]) && !/type="application\/json"/.test(m[1]));
+    const scr = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)].filter(m => !/\bsrc=/.test(m[1]) && !/type="application\/(?:ld\+)?json"/.test(m[1]));
     ok('hash CSP independent pentru TOATE scripturile inline (kit, pwa, aplicație)', scr.length === 3 && (ss.match(/sha256-/g) || []).length === 3 && scr.every(m => ss.includes("'sha256-" + crypto.createHash('sha256').update(m[2], 'utf8').digest('base64') + "'")), scr.length);
     ok("CSP: manifest-src 'self', worker-src 'self' blob:", /manifest-src 'self'(;|$)/.test(csp) && /worker-src 'self' blob:(;|$)/.test(csp), csp);
     for (const [mod, a] of [['build.mjs', 'check'], ['pwa/pwa.mjs', 'check']]) { const r = spawnSync(process.execPath, [path.resolve(process.env.FFF_KIT || path.resolve(here, '../../../fff-kit'), mod), a, path.resolve(here, '..')], {encoding: 'utf8'}); ok(mod + ' ' + a, r.status === 0, r.stdout + r.stderr); }

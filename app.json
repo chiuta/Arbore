@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "arbore",
   "name": "Arbore",
-  "version": "2.2.5",
-  "updated": "2026-12-13",
+  "version": "2.3.0",
+  "updated": "2026-12-26",
   "description": "Genealogie locală cu import și export GEDCOM 5.5.1, diagrame, calculator de rudenie cu denumiri românești și criptare opțională. Nu trimite nimic.",
   "egress": [],
   "permissions": [
@@ -16,8 +16,8 @@
   "storageKeys": [
     "nodup"
   ],
-  "sizeBytes": 985803,
-  "sha256": "6ec9d083acb6d2040d49e6d804704dcf4c924a10dd92121876882359ff7da7ce",
+  "sizeBytes": 991483,
+  "sha256": "4f34662c367782af5641690298344493ea53b4e5de7e41ffdd0acc1f2c3c535b",
   "csp": {
     "present": true,
     "directives": {
